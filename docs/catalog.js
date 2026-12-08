@@ -316,6 +316,12 @@ globalThis.ANDROID_CATALOG = {
           "install": "[Google Play](https://play.google.com/store/apps/details?id=com.server.auditor.ssh.client) · [Android download page](https://termius.com/download/android)"
         },
         {
+          "name": "Mobile SSH",
+          "description": "Manage concurrent SSH sessions across servers from Android, switch between tmux, herdr and Zellij panes, and transfer files over SFTP. Supports saved hosts, SSH jump hosts and port forwarding.",
+          "source": "[Official site](https://mobile-ssh.github.io/)",
+          "install": "[Google Play](https://play.google.com/store/apps/details?id=io.github.mobile_ssh)"
+        },
+        {
           "name": "Termux",
           "description": "Full terminal and Linux package environment on Android. Useful for SSH, scripting, Git, Python, local services and command-line tooling without a traditional Linux installation.",
           "source": "[GitHub](https://github.com/termux/termux-app)",
@@ -1028,6 +1034,12 @@ globalThis.ANDROID_CATALOG = {
           "description": "Удобный кроссплатформенный SSH/Mosh/Telnet/SFTP-клиент для удалённых серверов: сохранённые хосты/ключи, port forwarding, встроенный SFTP, несколько терминальных вкладок и мобильный keyboard addon. Хороший SSH-first вариант, когда нужны серверные сессии без локального Linux-окружения на Android.",
           "source": "[Официальный сайт](https://termius.com/) · [Возможности Android](https://www.termius.com/free-ssh-client-for-android)",
           "install": "[Google Play](https://play.google.com/store/apps/details?id=com.server.auditor.ssh.client) · [Страница Android](https://termius.com/download/android)"
+        },
+        {
+          "name": "Mobile SSH",
+          "description": "Позволяет вести несколько SSH-сеансов на разных серверах с Android, переключаться между панелями tmux, herdr и Zellij и передавать файлы по SFTP. Поддерживает сохранённые профили, подключение через промежуточный SSH-сервер и проброс портов.",
+          "source": "[Официальный сайт](https://mobile-ssh.github.io/)",
+          "install": "[Google Play](https://play.google.com/store/apps/details?id=io.github.mobile_ssh)"
         },
         {
           "name": "Termux",
