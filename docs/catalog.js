@@ -317,8 +317,8 @@ globalThis.ANDROID_CATALOG = {
         },
         {
           "name": "Mobile SSH",
-          "description": "Manage concurrent SSH sessions across servers from Android, switch between tmux, herdr and Zellij panes, and transfer files over SFTP. Supports saved hosts, SSH jump hosts and port forwarding.",
-          "source": "[Official site](https://mobile-ssh.github.io/)",
+          "description": "Free, closed-source SSH client for Android with up to eight concurrent terminal sessions in a resizable grid, tmux/herdr/Zellij managers, SFTP, saved hosts, SSH jump hosts and port forwarding. Supports Eternal Terminal for persistent remote sessions and alerts when Claude Code or Codex needs attention.",
+          "source": "[Official site](https://mobile-ssh.github.io/) · [Docs](https://mobile-ssh.github.io/docs/)",
           "install": "[Google Play](https://play.google.com/store/apps/details?id=io.github.mobile_ssh)"
         },
         {
@@ -1037,8 +1037,8 @@ globalThis.ANDROID_CATALOG = {
         },
         {
           "name": "Mobile SSH",
-          "description": "Позволяет вести несколько SSH-сеансов на разных серверах с Android, переключаться между панелями tmux, herdr и Zellij и передавать файлы по SFTP. Поддерживает сохранённые профили, подключение через промежуточный SSH-сервер и проброс портов.",
-          "source": "[Официальный сайт](https://mobile-ssh.github.io/)",
+          "description": "Бесплатный SSH-клиент для Android с закрытым исходным кодом: до восьми одновременных терминальных сессий в сетке с изменяемыми панелями, менеджеры tmux/herdr/Zellij, SFTP, сохранённые профили, промежуточные SSH-серверы и проброс портов. Поддерживает Eternal Terminal для устойчивых удалённых сессий и уведомления, когда Claude Code или Codex требуют внимания.",
+          "source": "[Официальный сайт](https://mobile-ssh.github.io/) · [Документация](https://mobile-ssh.github.io/docs/)",
           "install": "[Google Play](https://play.google.com/store/apps/details?id=io.github.mobile_ssh)"
         },
         {
